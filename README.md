@@ -1,4 +1,4 @@
-### Rodar o React
+### Rodar o React 2026.
 ```
 npm run dev
 ```
